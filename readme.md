@@ -21,4 +21,5 @@ Each command is added on its own branch and merged into `main`.
 - `pwd` — print the current working directory
 - `cp` — copy files
 - `mv` — move or rename files
+- `rm` — remove files
 
