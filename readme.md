@@ -9,6 +9,7 @@ Each command is added on its own branch and merged into `main`.
 - `git commit` — save staged changes to the repo
 - `git branch` — list and manage branches
 - `git checkout -b` — create and switch to a new branch
+- `git merge` — merge another branch into the current branch
 
 
 ## Linux Commands
