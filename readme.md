@@ -7,6 +7,8 @@ Each command is added on its own branch and merged into `main`.
 - `git status` — show repository status
 - `git add` — stage changes
 - `git commit` — save staged changes to the repo
+- `git branch` — list and manage branches
+
 
 ## Linux Commands
 
