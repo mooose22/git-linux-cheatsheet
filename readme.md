@@ -19,4 +19,5 @@ Each command is added on its own branch and merged into `main`.
 - `mkdir` — create a new directory
 - `touch` — create an empty file
 - `pwd` — print the current working directory
+- `cp` — copy files
 
