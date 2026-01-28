@@ -14,4 +14,6 @@ Each command is added on its own branch and merged into `main`.
 
 
 ## Linux Commands
+- `ls` — list files and directories
+
 
