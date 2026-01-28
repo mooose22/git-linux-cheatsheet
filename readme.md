@@ -4,6 +4,7 @@ This repository is used to practice Git branching and merging.
 Each command is added on its own branch and merged into `main`.
 
 ## Git Commands
+- `git status` — show repository status
 
 ## Linux Commands
 
