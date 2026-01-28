@@ -18,4 +18,5 @@ Each command is added on its own branch and merged into `main`.
 - `cd` — change the current directory
 - `mkdir` — create a new directory
 - `touch` — create an empty file
+- `pwd` — print the current working directory
 
